@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proint MLD - Professional Training & Web Development</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#hero">
+                <img src="assets/logo_mic.png" alt="Proint MLD" height="34">
+                <span>Proint MLD</span>
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#team">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <button id="theme-toggle" class="theme-toggle btn btn-sm btn-outline-light shadow-sm ms-3" type="button" aria-label="Toggle dark mode">
+                <i class="bi bi-moon-stars-fill"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero-section text-white d-flex align-items-center animate-on-scroll">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <span class="badge bg-primary mb-3 fs-6 px-3 py-2">Welcome to Proint MLD</span>
+                        <h1 class="display-4 fw-bold mb-3 text-gradient">
+                            Professional Training & Web Development
+                        </h1>
+                        <p class="lead hero-subtitle mb-4">
+                            Learn by building real projects with HTML, CSS, Bootstrap, and JavaScript.
+                        </p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="#services" class="btn btn-primary btn-lg px-4 py-3 shadow">Explore Services</a>
+                            <a href="#contact" class="btn btn-outline-light btn-lg px-4 py-3">Contact Us</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="p-4 rounded-4 bg-dark bg-opacity-50 border border-light border-opacity-25 backdrop-blur">
+                            <h3 class="h4 mb-3 text-primary"><i class="bi bi-rocket-takeoff me-2"></i>Build. Learn. Launch.</h3>
+                            <p class="mb-0">From fundamentals to deployment in one complete landing page project.</p>
+                            <div class="mt-3">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                    <span>Hands-on projects</span>
+                                </div>
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                    <span>Modern technologies</span>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                    <span>Portfolio-ready results</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-5 bg-light animate-on-scroll">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7">
+                        <h2 class="fw-bold mb-4 text-primary">About Proint MLD <img src="assets/logo_mic.png" alt="Proint MLD" height="37" style="padding-left: 5px;"></h2>
+                        <p class="lead mb-3">Proint MLD provides practical web development training for students and teams.</p>
+                        <p class="mb-4">Our method is simple: learn concepts quickly and apply them in real project sections. We focus on building complete, professional websites that you can add to your portfolio.</p>
+                        <div class="d-flex gap-3">
+                            <div class="text-center">
+                                <div class="h1 text-primary mb-1">50+</div>
+                                <small class="text-muted">Projects Completed</small>
+                            </div>
+                            <div class="text-center">
+                                <div class="h1 text-success mb-1">100+</div>
+                                <small class="text-muted">Happy Students</small>
+                            </div>
+                            <div class="text-center">
+                                <div class="h1 text-info mb-1">5</div>
+                                <small class="text-muted">Years Experience</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="p-4 rounded-4 border bg-white shadow-lg">
+                            <h3 class="h5 fw-bold text-primary mb-3"><i class="bi bi-star-fill me-2"></i>Why students choose us</h3>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2 d-flex align-items-center">
+                                    <i class="bi bi-check-circle-fill text-success me-3"></i>
+                                    <span>Project-based classes</span>
+                                </li>
+                                <li class="mb-2 d-flex align-items-center">
+                                    <i class="bi bi-check-circle-fill text-success me-3"></i>
+                                    <span>Modern stack</span>
+                                </li>
+                                <li class="mb-2 d-flex align-items-center">
+                                    <i class="bi bi-check-circle-fill text-success me-3"></i>
+                                    <span>Portfolio-ready outcome</span>
+                                </li>
+                                <li class="d-flex align-items-center">
+                                    <i class="bi bi-check-circle-fill text-success me-3"></i>
+                                    <span>Expert mentorship</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-5 animate-on-scroll">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="display-5 fw-bold text-primary">Our Services</h2>
+                    <p class="lead text-muted">Professional web solutions tailored to your needs</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm hover-card border-0">
+                            <div class="card-body text-center p-4">
+                                <div class="mb-3">
+                                    <i class="bi bi-code-slash display-4 text-primary"></i>
+                                </div>
+                                <h5 class="card-title fw-bold">Web Development</h5>
+                                <p class="card-text">Custom websites and landing pages built with modern standards, responsive design, and optimal performance.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm hover-card border-0">
+                            <div class="card-body text-center p-4">
+                                <div class="mb-3">
+                                    <i class="bi bi-lightbulb display-4 text-warning"></i>
+                                </div>
+                                <h5 class="card-title fw-bold">Consulting</h5>
+                                <p class="card-text">Expert support for architecture decisions, performance optimization, and user experience improvements.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm hover-card border-0">
+                            <div class="card-body text-center p-4">
+                                <div class="mb-3">
+                                    <i class="bi bi-mortarboard-fill display-4 text-success"></i>
+                                </div>
+                                <h5 class="card-title fw-bold">Training</h5>
+                                <p class="card-text">Practical workshops and courses for students and development teams looking to master modern web technologies.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="team" class="py-5 bg-light animate-on-scroll">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="display-5 fw-bold text-primary">Our Team</h2>
+                    <p class="lead text-muted">Meet the experts behind Proint MLD</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card text-center border-0 shadow-sm hover-card">
+                            <div class="card-body p-4">
+                                <img src="assets/images/team/tigalodonjpg.jpg" alt="David Pascu" class="img-fluid rounded-circle mb-3" style="max-width: 80px;">
+                                <h5 class="fw-bold">David Pascu</h5>
+                                <p class="text-muted mb-2">Team Manager</p>
+                                <p class="small text-muted">Expert in full-stack development with 5+ years of teaching experience.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card text-center border-0 shadow-sm hover-card">
+                            <div class="card-body p-4">
+                                <img src="assets/images/team/robi.jpg" alt="Stoian Robert" class="img-fluid rounded-circle mb-3" style="max-width: 80px;">
+                                <h5 class="fw-bold">Stoian Robert</h5>
+                                <p class="text-muted mb-2">Backend Developer</p>
+                                <p class="small text-muted">Specializes in modern JavaScript frameworks and responsive design.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card text-center border-0 shadow-sm hover-card">
+                            <div class="card-body p-4">
+                                <div class="rounded-circle bg-success text-white d-inline-flex align-items-center justify-content-center mb-3 mx-auto" style="width: 80px; height: 80px; font-size: 1.5rem; font-weight: bold;">NM</div>
+                                <h5 class="fw-bold">Nechitescu Mihai</h5>
+                                <p class="text-muted mb-2">Frontend Developer</p>
+                                <p class="small text-muted">UI/UX expert focused on creating intuitive and beautiful user experiences.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-5 animate-on-scroll">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="text-center mb-5">
+                            <h2 class="display-5 fw-bold text-primary">Get In Touch</h2>
+                            <p class="lead text-muted">Ready to start your web development journey? Contact us today!</p>
+                        </div>
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="p-4 rounded-4 bg-light text-center h-100">
+                                    <i class="bi bi-envelope-fill display-4 text-primary mb-3"></i>
+                                    <h5 class="fw-bold">Email Us</h5>
+                                    <p class="text-muted">info@prointmld.com</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="p-4 rounded-4 bg-light text-center h-100">
+                                    <i class="bi bi-telephone-fill display-4 text-success mb-3"></i>
+                                    <h5 class="fw-bold">Call Us</h5>
+                                    <p class="text-muted">+40 123 456 789</p>
+                                </div>
+                            </div>
+                        </div>
+                        <form id="contact-form" action="#" method="POST" class="mt-5 p-4 rounded-4 bg-white shadow-sm" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label fw-bold">Name</label>
+                                    <input id="name" name="name" type="text" class="form-control form-control-lg" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label fw-bold">Email</label>
+                                    <input id="email" name="email" type="email" class="form-control form-control-lg" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label fw-bold">Message</label>
+                                <textarea id="message" name="message" class="form-control form-control-lg" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4 text-center bg-dark text-light border-top">
+        <div class="container">
+            <p class="mb-2">&copy; 2026 Proint MLD. All rights reserved.</p>
+            <p class="mb-0 text-secondary">
+                Professional Training & Web Development Consulting
+            </p>
+        </div>
+    </footer>
+
+    <button class="back-to-top btn btn-primary btn-lg rounded-circle shadow-lg" aria-label="Back to top">
+        <i class="bi bi-arrow-up-short fs-3"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
